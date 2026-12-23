@@ -11,11 +11,11 @@ Overview
 
 The module adds an arrow to the chatter of every form. When the chatter is folded, the form takes the full width of the screen, and a bar shows the number of notes, messages and planned activities, live. The chatter is folded by default. It works on computers, tablets and phones.
 
-.. image:: ../static/description/folded.png
+.. image:: https://apps.odoocdn.com/apps/assets/19.0/crocdoo_chatter_fold/folded.png
    :alt: Chatter folded
    :width: 100%
 
-.. image:: ../static/description/unfolded.png
+.. image:: https://apps.odoocdn.com/apps/assets/19.0/crocdoo_chatter_fold/unfolded.png
    :alt: Chatter unfolded
    :width: 100%
 
@@ -45,11 +45,11 @@ Usage
 - A message being written is kept when you fold the chatter, except on records with an attachment preview, where the layout changes.
 - The attachment preview, for example on vendor bills, folds with the chatter.
 
-.. image:: ../static/description/bill_unfolded.png
+.. image:: https://apps.odoocdn.com/apps/assets/19.0/crocdoo_chatter_fold/bill_unfolded.png
    :alt: Vendor bill, chatter unfolded
    :width: 100%
 
-.. image:: ../static/description/bill_folded.png
+.. image:: https://apps.odoocdn.com/apps/assets/19.0/crocdoo_chatter_fold/bill_folded.png
    :alt: Vendor bill, chatter folded
    :width: 100%
 
@@ -58,7 +58,7 @@ Phones and tablets
 
 Below the form, the folded bar stays at the bottom of the screen: the counters are visible without scrolling. The touch target is at least 44 pixels high. One tap opens the chatter and scrolls to it. The choice is shared with the computer.
 
-.. image:: ../static/description/mobile.png
+.. image:: https://apps.odoocdn.com/apps/assets/19.0/crocdoo_chatter_fold/mobile.png
    :alt: Chatter folded and open on a phone
    :width: 100%
 
