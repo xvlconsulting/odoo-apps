@@ -1,0 +1,31 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* crocdoo_chatter_fold
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+
+#. module: crocdoo_chatter_fold
+#: model:ir.module.module,shortdesc:base.module_crocdoo_chatter_fold
+msgid "Croc'doo Chatter Fold"
+msgstr "Croc'doo Chatter Fold"
+
+#. module: crocdoo_chatter_fold
+#: model:ir.module.module,summary:base.module_crocdoo_chatter_fold
+msgid "Hide or show the chatter in one click, get full-width forms and keep live counters of notes, messages and activities"
+msgstr "Masquez ou affichez le chatter en un clic, gagnez des formulaires en pleine largeur et gardez le nombre de notes, messages et activités en direct"
+
+#. module: crocdoo_chatter_fold
+#: model:ir.model.fields,field_description:crocdoo_chatter_fold.field_open_chatters
+msgid "Open chatters"
+msgstr "Chatters ouverts"
+
+#. module: crocdoo_chatter_fold
+#: model:ir.model.fields,help:crocdoo_chatter_fold.field_open_chatters
+msgid "Models whose chatter this user keeps open, separated by commas. Everywhere else, the chatter is folded."
+msgstr "Modèles dont cet utilisateur garde le chatter ouvert, séparés par des virgules. Partout ailleurs, le chatter est replié."

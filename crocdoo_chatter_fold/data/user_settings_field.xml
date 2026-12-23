@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Croc'doo (https://www.crocdoo.fr)
+     License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
+<odoo>
+    <!-- Declared as data, not in Python, so that the module can be imported on
+         Odoo Online. Odoo sends every field of this model with the session. -->
+    <record id="field_open_chatters" model="ir.model.fields">
+        <field name="name">x_crocdoo_open_chatters</field>
+        <field name="model_id" ref="base.model_res_users_settings"/>
+        <field name="ttype">char</field>
+        <field name="field_description">Open chatters</field>
+        <field name="help">Models whose chatter this user keeps open, separated by commas. Everywhere else, the chatter is folded.</field>
+        <field name="copied" eval="False"/>
+    </record>
+</odoo>
